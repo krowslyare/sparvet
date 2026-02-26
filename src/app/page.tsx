@@ -328,7 +328,7 @@ export default function Home() {
             >
               <div>
                 <motion.div variants={fadeUp} className="section-label">
-                  <Sparkles size={16} /> Promociones Especiales
+                  Promociones Especiales
                 </motion.div>
                 <motion.h2 variants={fadeUp} className="section-title">
                   Aprovecha nuestras campañas
